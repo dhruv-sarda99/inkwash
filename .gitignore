@@ -1,0 +1,25 @@
+# Blender session files and possible backup copies
+*.blend[0-9]*
+*.blend@
+*.blend~
+*.blend.tmp
+*.blend.gz
+*.blend
+!wolf/Winter-Wolf-Lite.blend
+
+# Local data, downloaded material and build products
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+cache/
+qc/
+release/
+references/
+renders/
+Thumbs.db
+.DS_Store

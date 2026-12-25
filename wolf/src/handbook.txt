@@ -1,0 +1,42 @@
+WINTER WOLF   /   Canis lupus                                    1.0.0
+=====================================================================
+
+Open in Blender 4.5 LTS. The rig, materials and groom are embedded.
+No Python add-ons, texture downloads or script execution are required.
+
+POSING
+Select "Wolf    •    Controls" from "00    Pose" in the Outliner.
+In Object Properties (orange square), expand Custom Properties.
+The studio cameras are independent of the wolf. Numpad 0 leaves camera view.
+The opening view has overlays off. Use the Overlays button in the
+3D Viewport header to see the rig and paw targets.
+
+Carriage lifts the neck. Turn, Pitch and Tilt pose the skull.
+Look sideways and Look up steer the eyes. Blink closes both lids.
+Ears folds them back. Ear offset changes the difference between ears.
+Jaw opens the mouth. Snarl lifts the lips. Brush swings the tail.
+Try Jaw 0.14, Snarl 0.92, Ears 0.83 and Pitch -3 for a warning.
+
+For a planted stance enable Plant paws. Use the four Paw objects in
+Object Mode to pose the feet. Move the Pelvis in Pose Mode to shift
+weight. The limbs cannot stretch to reach a distant target. Keep the
+targets within reach, or adjust the shoulders and hips. Switch off
+Plant paws for FK. Move the Controls object to move the entire wolf.
+
+DISPLAY
+Solid preview uses a lighter, coloured approximation. F12 always
+renders the complete groom in Cycles. Switch off Solid preview before
+using Rendered viewport shading. The Workbench view lacks optical
+shading and the fine variation in the hair. For light posing, hide
+05    Groom using its eye icon in the Outliner.
+
+REUSE
+Append the Winter wolf collection from this file into your own scene.
+Use Cycles for the hair shader. Lights and cameras are separate.
+The Root binding UV layer attaches hairs. Preserve its islands, the
+face order and the rest_position attribute when editing the skin.
+Duplicate your working file before making topology changes.
+
+© 2026 dhruv-sarda99. All rights reserved. Use and refinement require
+permission from the owner. See the repository for the full notice.
+https://github.com/dhruv-sarda99/inkwash
