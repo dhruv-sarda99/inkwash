@@ -1,0 +1,196 @@
+{
+  "mesh_quads": 197054,
+  "mesh_vertices": 197056,
+  "euler": 2,
+  "rig_bones": 58,
+  "native_hair_curves": 245086,
+  "cameras": [
+    "View  \u2022  portrait",
+    "View  \u2022  face",
+    "View  \u2022  quarter",
+    "View  \u2022  profile",
+    "View  \u2022  whole",
+    "View  \u2022  hero",
+    "View  \u2022  trail",
+    "View  \u2022  stand",
+    "View  \u2022  behind",
+    "View  \u2022  iris",
+    "View  \u2022  muzzle",
+    "View  \u2022  haunch",
+    "View  \u2022  feet"
+  ],
+  "has_linked_files": false,
+  "unpacked_images": [],
+  "tests": {
+    "neutral": {
+      "max_bone_delta_mm": 3.7e-05,
+      "skin_above_ground_mm": 0.7667,
+      "skin_max_extension_mm": 0.3085,
+      "skin_p999_ratio": 1.1755,
+      "fibres": {
+        "Facial guard hairs": {
+          "number": 67294,
+          "p99_attachment_mm": 5e-05,
+          "max_attachment_mm": 0.00013,
+          "over_half_mm": 0
+        },
+        "Banded mantle": {
+          "number": 166278,
+          "p99_attachment_mm": 4e-05,
+          "max_attachment_mm": 0.0001,
+          "over_half_mm": 0
+        },
+        "Vibrissae": {
+          "number": 68,
+          "p99_attachment_mm": 7e-05,
+          "max_attachment_mm": 7e-05,
+          "over_half_mm": 0
+        },
+        "Orbital hair.R": {
+          "number": 5723,
+          "p99_attachment_mm": 5e-05,
+          "max_attachment_mm": 8e-05,
+          "over_half_mm": 0
+        },
+        "Orbital hair.L": {
+          "number": 5723,
+          "p99_attachment_mm": 5e-05,
+          "max_attachment_mm": 7e-05,
+          "over_half_mm": 0
+        }
+      },
+      "iris_delta_mm.L": 0.4801,
+      "iris_delta_mm.R": 0.48
+    },
+    "turned": {
+      "max_bone_delta_mm": 3.7e-05,
+      "skin_above_ground_mm": 0.7667,
+      "skin_max_extension_mm": 2.5083,
+      "skin_p999_ratio": 1.7327,
+      "fibres": {
+        "Facial guard hairs": {
+          "number": 67294,
+          "p99_attachment_mm": 6e-05,
+          "max_attachment_mm": 0.34398,
+          "over_half_mm": 0
+        },
+        "Banded mantle": {
+          "number": 166278,
+          "p99_attachment_mm": 4e-05,
+          "max_attachment_mm": 0.07566,
+          "over_half_mm": 0
+        },
+        "Vibrissae": {
+          "number": 68,
+          "p99_attachment_mm": 5e-05,
+          "max_attachment_mm": 5e-05,
+          "over_half_mm": 0
+        },
+        "Orbital hair.R": {
+          "number": 5723,
+          "p99_attachment_mm": 6e-05,
+          "max_attachment_mm": 8e-05,
+          "over_half_mm": 0
+        },
+        "Orbital hair.L": {
+          "number": 5723,
+          "p99_attachment_mm": 5e-05,
+          "max_attachment_mm": 8e-05,
+          "over_half_mm": 0
+        }
+      },
+      "iris_delta_mm.L": 0.4801,
+      "iris_delta_mm.R": 0.4801
+    },
+    "open": {
+      "max_bone_delta_mm": 3.7e-05,
+      "skin_above_ground_mm": 0.7667,
+      "skin_max_extension_mm": 3.34,
+      "skin_p999_ratio": 2.5354,
+      "fibres": {
+        "Facial guard hairs": {
+          "number": 67294,
+          "p99_attachment_mm": 6e-05,
+          "max_attachment_mm": 0.04294,
+          "over_half_mm": 0
+        },
+        "Banded mantle": {
+          "number": 166278,
+          "p99_attachment_mm": 4e-05,
+          "max_attachment_mm": 0.00012,
+          "over_half_mm": 0
+        },
+        "Vibrissae": {
+          "number": 68,
+          "p99_attachment_mm": 4e-05,
+          "max_attachment_mm": 5e-05,
+          "over_half_mm": 0
+        },
+        "Orbital hair.R": {
+          "number": 5723,
+          "p99_attachment_mm": 5e-05,
+          "max_attachment_mm": 8e-05,
+          "over_half_mm": 0
+        },
+        "Orbital hair.L": {
+          "number": 5723,
+          "p99_attachment_mm": 5e-05,
+          "max_attachment_mm": 8e-05,
+          "over_half_mm": 0
+        }
+      },
+      "iris_delta_mm.L": 0.4801,
+      "iris_delta_mm.R": 0.48
+    },
+    "blink": {
+      "max_bone_delta_mm": 3.7e-05,
+      "skin_above_ground_mm": 0.7667,
+      "skin_max_extension_mm": 1.3203,
+      "skin_p999_ratio": 1.5769,
+      "fibres": {
+        "Facial guard hairs": {
+          "number": 67294,
+          "p99_attachment_mm": 6e-05,
+          "max_attachment_mm": 0.00011,
+          "over_half_mm": 0
+        },
+        "Banded mantle": {
+          "number": 166278,
+          "p99_attachment_mm": 4e-05,
+          "max_attachment_mm": 0.0001,
+          "over_half_mm": 0
+        },
+        "Vibrissae": {
+          "number": 68,
+          "p99_attachment_mm": 5e-05,
+          "max_attachment_mm": 5e-05,
+          "over_half_mm": 0
+        },
+        "Orbital hair.R": {
+          "number": 5723,
+          "p99_attachment_mm": 6e-05,
+          "max_attachment_mm": 9e-05,
+          "over_half_mm": 0
+        },
+        "Orbital hair.L": {
+          "number": 5723,
+          "p99_attachment_mm": 6e-05,
+          "max_attachment_mm": 9e-05,
+          "over_half_mm": 0
+        }
+      },
+      "iris_delta_mm.L": 0.48,
+      "iris_delta_mm.R": 0.48
+    }
+  },
+  "boundary_or_nonmanifold_edges": 0,
+  "edition": "lite",
+  "version": "1.0.0",
+  "contact_tests": {
+    "engage_max_mm": 7.5e-05,
+    "weight_shift_max_mm": 9.3e-05,
+    "lift_tracking_max_mm": 0.002993,
+    "three_fixed_max_mm": 9.3e-05
+  },
+  "simple_drivers": 87
+}

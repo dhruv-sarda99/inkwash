@@ -1,0 +1,18 @@
+{
+  "Moon": {
+    "bones": 58,
+    "curves": 245086,
+    "turn_displacement_mm": 23.939372,
+    "partner_movement_mm": 0.0,
+    "return_error_mm": 0.0,
+    "body_height_cm": 33.03
+  },
+  "Wolf": {
+    "bones": 49,
+    "curves": 177794,
+    "turn_displacement_mm": 111.043163,
+    "partner_movement_mm": 0.0,
+    "return_error_mm": 0.0,
+    "body_height_cm": 93.1
+  }
+}

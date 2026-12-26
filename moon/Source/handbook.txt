@@ -1,0 +1,33 @@
+MOON   /   Felis catus                                      1.0
+================================================================
+
+Brown-grey mackerel tabby from The Boy Who Drew Cats.
+Her natural markings are part of the surface colour and rooted coat.
+
+Open in Blender 4.5 LTS. Render with Cycles using F12. The Solid view
+has a simplified coat for posing. Disable Solid preview on the Moon
+controls before switching the viewport to Rendered.
+
+Choose Moon    •    Controls in the 00    Pose collection. In Object
+Properties, expand Custom Properties. Turn, Pitch and Tilt pose the
+head. Carriage changes neck height. Look sideways and Look up aim
+the eyes. Pupils controls dilation. Blink closes the lids around
+the eye. Use Ears, Ear offset and Twist ears for her expression.
+
+Open the Jaw with Snarl to curl the upper lip. Claws extends all four
+sets of claws from their sheaths. Tail swing and Tail height steer
+the base. Tail curl controls the last third of the tail.
+
+To shift weight, turn on Plant paws and move Pelvis in Pose Mode.
+Pose an individual foot with its Paw circle. Keep targets in reach.
+Stretch is disabled. Feet need to be placed against the set.
+Use Numpad 0 and turn on Overlays to see the full skeleton.
+
+Use File > Append and select the Moon collection under Collection
+to bring just the animal and controls into another file. Hair is
+attached with the Root binding UV layer. Retain the UV islands, the
+point order, surface_uv_coordinate and the Velvet and Pigment colours.
+Save a duplicate before changing mesh topology.
+
+© 2026 dhruv-sarda99. All rights reserved. Permission required for
+use, modification or redistribution.

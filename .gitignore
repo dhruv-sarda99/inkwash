@@ -6,6 +6,7 @@
 *.blend.gz
 *.blend
 !wolf/Winter-Wolf-Lite.blend
+!moon/Moon-Lite.blend
 
 # Local data, downloaded material and build products
 .env

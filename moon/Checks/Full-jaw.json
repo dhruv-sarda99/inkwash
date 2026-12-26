@@ -1,0 +1,25 @@
+{
+  "chin_sites": 1842,
+  "poses": {
+    "closed": {
+      "median_delta_mm": 8e-05,
+      "p99_delta_mm": 0.0001,
+      "max_delta_mm": 0.0001
+    },
+    "parted": {
+      "median_delta_mm": 3e-05,
+      "p99_delta_mm": 6e-05,
+      "max_delta_mm": 6e-05
+    },
+    "warning": {
+      "median_delta_mm": 6e-05,
+      "p99_delta_mm": 8e-05,
+      "max_delta_mm": 9e-05
+    },
+    "open": {
+      "median_delta_mm": 3e-05,
+      "p99_delta_mm": 5e-05,
+      "max_delta_mm": 5e-05
+    }
+  }
+}

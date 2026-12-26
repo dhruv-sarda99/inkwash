@@ -1,0 +1,272 @@
+{
+  "standing": {
+    "feet": {
+      "Front.R": {
+        "floor_mm": -0.02,
+        "max_error_mm": 6e-05
+      },
+      "Front.L": {
+        "floor_mm": -0.02,
+        "max_error_mm": 5e-05
+      },
+      "Back.R": {
+        "floor_mm": -0.02,
+        "max_error_mm": 9e-05
+      },
+      "Back.L": {
+        "floor_mm": -0.02,
+        "max_error_mm": 8e-05
+      }
+    },
+    "paw_skin_crosstalk_mm": 0.0,
+    "max_stretch_mm": 0.00011,
+    "body_above_floor_mm": 0.7362,
+    "bend": {
+      "Back.R": {
+        "knee": {
+          "angle_degrees": 101.494,
+          "forward_offset_mm": 57.0042
+        },
+        "hock": {
+          "angle_degrees": 120.327,
+          "forward_offset_mm": -34.5898
+        }
+      },
+      "Back.L": {
+        "knee": {
+          "angle_degrees": 109.534,
+          "forward_offset_mm": 53.3287
+        },
+        "hock": {
+          "angle_degrees": 103.756,
+          "forward_offset_mm": -43.6891
+        }
+      }
+    }
+  },
+  "stride": {
+    "feet": {
+      "Front.R": {
+        "floor_mm": 13.6277,
+        "max_error_mm": 4e-05
+      },
+      "Front.L": {
+        "floor_mm": -0.02,
+        "max_error_mm": 7e-05
+      },
+      "Back.R": {
+        "floor_mm": -0.02,
+        "max_error_mm": 9e-05
+      },
+      "Back.L": {
+        "floor_mm": -0.0201,
+        "max_error_mm": 6e-05
+      }
+    },
+    "paw_skin_crosstalk_mm": 0.0,
+    "max_stretch_mm": 0.00013,
+    "body_above_floor_mm": 0.7362,
+    "bend": {
+      "Back.R": {
+        "knee": {
+          "angle_degrees": 121.789,
+          "forward_offset_mm": 43.8584
+        },
+        "hock": {
+          "angle_degrees": 99.534,
+          "forward_offset_mm": -44.4817
+        }
+      },
+      "Back.L": {
+        "knee": {
+          "angle_degrees": 94.801,
+          "forward_offset_mm": 62.4151
+        },
+        "hock": {
+          "angle_degrees": 123.851,
+          "forward_offset_mm": -33.7588
+        }
+      }
+    }
+  },
+  "reach": {
+    "feet": {
+      "Front.R": {
+        "floor_mm": -0.02,
+        "max_error_mm": 4e-05
+      },
+      "Front.L": {
+        "floor_mm": 12.32,
+        "max_error_mm": 4e-05
+      },
+      "Back.R": {
+        "floor_mm": -0.0199,
+        "max_error_mm": 0.0001
+      },
+      "Back.L": {
+        "floor_mm": -0.02,
+        "max_error_mm": 5e-05
+      }
+    },
+    "paw_skin_crosstalk_mm": 0.0,
+    "max_stretch_mm": 0.00011,
+    "body_above_floor_mm": 0.7371,
+    "bend": {
+      "Back.R": {
+        "knee": {
+          "angle_degrees": 101.736,
+          "forward_offset_mm": 56.8167
+        },
+        "hock": {
+          "angle_degrees": 125.32,
+          "forward_offset_mm": -31.9515
+        }
+      },
+      "Back.L": {
+        "knee": {
+          "angle_degrees": 115.987,
+          "forward_offset_mm": 49.0485
+        },
+        "hock": {
+          "angle_degrees": 101.825,
+          "forward_offset_mm": -44.5476
+        }
+      }
+    }
+  },
+  "step": {
+    "feet": {
+      "Front.R": {
+        "floor_mm": -0.02,
+        "max_error_mm": 2e-05
+      },
+      "Front.L": {
+        "floor_mm": 15.2741,
+        "max_error_mm": 4e-05
+      },
+      "Back.R": {
+        "floor_mm": -0.0199,
+        "max_error_mm": 9e-05
+      },
+      "Back.L": {
+        "floor_mm": -0.02,
+        "max_error_mm": 6e-05
+      }
+    },
+    "paw_skin_crosstalk_mm": 0.0,
+    "max_stretch_mm": 0.00011,
+    "body_above_floor_mm": 0.7371,
+    "bend": {
+      "Back.R": {
+        "knee": {
+          "angle_degrees": 99.408,
+          "forward_offset_mm": 58.2316
+        },
+        "hock": {
+          "angle_degrees": 119.721,
+          "forward_offset_mm": -34.8781
+        }
+      },
+      "Back.L": {
+        "knee": {
+          "angle_degrees": 111.374,
+          "forward_offset_mm": 52.1424
+        },
+        "hock": {
+          "angle_degrees": 101.538,
+          "forward_offset_mm": -44.6711
+        }
+      }
+    }
+  },
+  "transfer": {
+    "feet": {
+      "Front.R": {
+        "floor_mm": -0.02,
+        "max_error_mm": 4e-05
+      },
+      "Front.L": {
+        "floor_mm": -0.0201,
+        "max_error_mm": 6e-05
+      },
+      "Back.R": {
+        "floor_mm": 22.845,
+        "max_error_mm": 0.00011
+      },
+      "Back.L": {
+        "floor_mm": -0.02,
+        "max_error_mm": 4e-05
+      }
+    },
+    "paw_skin_crosstalk_mm": 0.0,
+    "max_stretch_mm": 0.00015,
+    "body_above_floor_mm": 0.7362,
+    "bend": {
+      "Back.R": {
+        "knee": {
+          "angle_degrees": 73.703,
+          "forward_offset_mm": 72.2711
+        },
+        "hock": {
+          "angle_degrees": 149.251,
+          "forward_offset_mm": -18.5699
+        }
+      },
+      "Back.L": {
+        "knee": {
+          "angle_degrees": 107.223,
+          "forward_offset_mm": 54.7265
+        },
+        "hock": {
+          "angle_degrees": 102.683,
+          "forward_offset_mm": -44.0907
+        }
+      }
+    }
+  },
+  "transfer_left": {
+    "feet": {
+      "Front.R": {
+        "floor_mm": -0.02,
+        "max_error_mm": 3e-05
+      },
+      "Front.L": {
+        "floor_mm": -0.02,
+        "max_error_mm": 5e-05
+      },
+      "Back.R": {
+        "floor_mm": -0.02,
+        "max_error_mm": 9e-05
+      },
+      "Back.L": {
+        "floor_mm": 14.178,
+        "max_error_mm": 5e-05
+      }
+    },
+    "paw_skin_crosstalk_mm": 0.0,
+    "max_stretch_mm": 0.00015,
+    "body_above_floor_mm": 0.7362,
+    "bend": {
+      "Back.R": {
+        "knee": {
+          "angle_degrees": 114.145,
+          "forward_offset_mm": 48.9411
+        },
+        "hock": {
+          "angle_degrees": 99.448,
+          "forward_offset_mm": -44.4477
+        }
+      },
+      "Back.L": {
+        "knee": {
+          "angle_degrees": 80.459,
+          "forward_offset_mm": 70.3857
+        },
+        "hock": {
+          "angle_degrees": 137.886,
+          "forward_offset_mm": -25.9512
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,389 @@
+{
+  "edition": "lite",
+  "trials": [
+    {
+      "leg": "Back.R",
+      "forward_mm": -35.0,
+      "lift_mm": 0.0,
+      "angle_degrees": 0.0,
+      "max_bone_stretch_mm": 0.000134,
+      "max_support_pad_drift_mm": 0.0,
+      "max_tracking_error_mm": 2.1e-05,
+      "sole_clearance_mm": -0.02,
+      "knee_offset_mm": 51.1105,
+      "hock_offset_mm": -42.0895,
+      "skin_edge_ratio_p01_p99": [
+        0.8553,
+        1.3864
+      ]
+    },
+    {
+      "leg": "Back.R",
+      "forward_mm": -35.0,
+      "lift_mm": 14.0,
+      "angle_degrees": 8.0,
+      "max_bone_stretch_mm": 0.000134,
+      "max_support_pad_drift_mm": 0.0,
+      "max_tracking_error_mm": 3.4e-05,
+      "sole_clearance_mm": 12.1297,
+      "knee_offset_mm": 63.1421,
+      "hock_offset_mm": -42.0864,
+      "skin_edge_ratio_p01_p99": [
+        0.3528,
+        1.2273
+      ]
+    },
+    {
+      "leg": "Back.R",
+      "forward_mm": -35.0,
+      "lift_mm": 26.0,
+      "angle_degrees": 18.0,
+      "max_bone_stretch_mm": 0.000134,
+      "max_support_pad_drift_mm": 0.0,
+      "max_tracking_error_mm": 3e-05,
+      "sole_clearance_mm": 21.6063,
+      "knee_offset_mm": 70.9243,
+      "hock_offset_mm": -38.7853,
+      "skin_edge_ratio_p01_p99": [
+        0.2456,
+        1.1406
+      ]
+    },
+    {
+      "leg": "Back.R",
+      "forward_mm": -10.0,
+      "lift_mm": 0.0,
+      "angle_degrees": 0.0,
+      "max_bone_stretch_mm": 0.000134,
+      "max_support_pad_drift_mm": 0.0,
+      "max_tracking_error_mm": 1.7e-05,
+      "sole_clearance_mm": -0.02,
+      "knee_offset_mm": 54.9254,
+      "hock_offset_mm": -38.9934,
+      "skin_edge_ratio_p01_p99": [
+        0.9602,
+        1.093
+      ]
+    },
+    {
+      "leg": "Back.R",
+      "forward_mm": -10.0,
+      "lift_mm": 14.0,
+      "angle_degrees": 8.0,
+      "max_bone_stretch_mm": 0.000134,
+      "max_support_pad_drift_mm": 0.0,
+      "max_tracking_error_mm": 3.3e-05,
+      "sole_clearance_mm": 12.1297,
+      "knee_offset_mm": 65.3369,
+      "hock_offset_mm": -37.7399,
+      "skin_edge_ratio_p01_p99": [
+        0.222,
+        1.0846
+      ]
+    },
+    {
+      "leg": "Back.R",
+      "forward_mm": -10.0,
+      "lift_mm": 26.0,
+      "angle_degrees": 18.0,
+      "max_bone_stretch_mm": 0.000134,
+      "max_support_pad_drift_mm": 0.0,
+      "max_tracking_error_mm": 6.7e-05,
+      "sole_clearance_mm": 21.6063,
+      "knee_offset_mm": 71.7726,
+      "hock_offset_mm": -32.6774,
+      "skin_edge_ratio_p01_p99": [
+        0.2814,
+        1.206
+      ]
+    },
+    {
+      "leg": "Back.R",
+      "forward_mm": 15.0,
+      "lift_mm": 0.0,
+      "angle_degrees": 0.0,
+      "max_bone_stretch_mm": 0.000134,
+      "max_support_pad_drift_mm": 0.0,
+      "max_tracking_error_mm": 1.2e-05,
+      "sole_clearance_mm": -0.02,
+      "knee_offset_mm": 55.7839,
+      "hock_offset_mm": -34.3211,
+      "skin_edge_ratio_p01_p99": [
+        0.8769,
+        1.0591
+      ]
+    },
+    {
+      "leg": "Back.R",
+      "forward_mm": 15.0,
+      "lift_mm": 14.0,
+      "angle_degrees": 8.0,
+      "max_bone_stretch_mm": 0.000134,
+      "max_support_pad_drift_mm": 0.0,
+      "max_tracking_error_mm": 4.4e-05,
+      "sole_clearance_mm": 12.1297,
+      "knee_offset_mm": 65.1263,
+      "hock_offset_mm": -31.7503,
+      "skin_edge_ratio_p01_p99": [
+        0.2915,
+        1.1839
+      ]
+    },
+    {
+      "leg": "Back.R",
+      "forward_mm": 15.0,
+      "lift_mm": 26.0,
+      "angle_degrees": 18.0,
+      "max_bone_stretch_mm": 0.000134,
+      "max_support_pad_drift_mm": 0.0,
+      "max_tracking_error_mm": 3.6e-05,
+      "sole_clearance_mm": 21.6063,
+      "knee_offset_mm": 70.4464,
+      "hock_offset_mm": -24.9478,
+      "skin_edge_ratio_p01_p99": [
+        0.2813,
+        1.3262
+      ]
+    },
+    {
+      "leg": "Back.R",
+      "forward_mm": 40.0,
+      "lift_mm": 0.0,
+      "angle_degrees": 0.0,
+      "max_bone_stretch_mm": 0.000134,
+      "max_support_pad_drift_mm": 0.0,
+      "max_tracking_error_mm": 2.4e-05,
+      "sole_clearance_mm": -0.02,
+      "knee_offset_mm": 53.8359,
+      "hock_offset_mm": -28.2065,
+      "skin_edge_ratio_p01_p99": [
+        0.7206,
+        1.2121
+      ]
+    },
+    {
+      "leg": "Back.R",
+      "forward_mm": 40.0,
+      "lift_mm": 14.0,
+      "angle_degrees": 8.0,
+      "max_bone_stretch_mm": 0.000134,
+      "max_support_pad_drift_mm": 0.0,
+      "max_tracking_error_mm": 2.3e-05,
+      "sole_clearance_mm": 12.1297,
+      "knee_offset_mm": 62.4885,
+      "hock_offset_mm": -24.4258,
+      "skin_edge_ratio_p01_p99": [
+        0.4585,
+        1.2799
+      ]
+    },
+    {
+      "leg": "Back.R",
+      "forward_mm": 40.0,
+      "lift_mm": 26.0,
+      "angle_degrees": 18.0,
+      "max_bone_stretch_mm": 0.000134,
+      "max_support_pad_drift_mm": 0.0,
+      "max_tracking_error_mm": 3.2e-05,
+      "sole_clearance_mm": 21.6063,
+      "knee_offset_mm": 66.8245,
+      "hock_offset_mm": -16.245,
+      "skin_edge_ratio_p01_p99": [
+        0.2883,
+        1.4214
+      ]
+    },
+    {
+      "leg": "Back.L",
+      "forward_mm": -35.0,
+      "lift_mm": 0.0,
+      "angle_degrees": 0.0,
+      "max_bone_stretch_mm": 0.000104,
+      "max_support_pad_drift_mm": 0.0,
+      "max_tracking_error_mm": 3.4e-05,
+      "sole_clearance_mm": -0.0201,
+      "knee_offset_mm": 49.0795,
+      "hock_offset_mm": -43.6604,
+      "skin_edge_ratio_p01_p99": [
+        0.8218,
+        1.6655
+      ]
+    },
+    {
+      "leg": "Back.L",
+      "forward_mm": -35.0,
+      "lift_mm": 14.0,
+      "angle_degrees": 8.0,
+      "max_bone_stretch_mm": 0.000149,
+      "max_support_pad_drift_mm": 0.0,
+      "max_tracking_error_mm": 2.8e-05,
+      "sole_clearance_mm": 12.1296,
+      "knee_offset_mm": 62.1027,
+      "hock_offset_mm": -43.7719,
+      "skin_edge_ratio_p01_p99": [
+        0.6358,
+        1.212
+      ]
+    },
+    {
+      "leg": "Back.L",
+      "forward_mm": -35.0,
+      "lift_mm": 26.0,
+      "angle_degrees": 18.0,
+      "max_bone_stretch_mm": 0.000164,
+      "max_support_pad_drift_mm": 0.0,
+      "max_tracking_error_mm": 5.2e-05,
+      "sole_clearance_mm": 21.6062,
+      "knee_offset_mm": 70.7018,
+      "hock_offset_mm": -40.9604,
+      "skin_edge_ratio_p01_p99": [
+        0.2841,
+        1.229
+      ]
+    },
+    {
+      "leg": "Back.L",
+      "forward_mm": -10.0,
+      "lift_mm": 0.0,
+      "angle_degrees": 0.0,
+      "max_bone_stretch_mm": 0.000134,
+      "max_support_pad_drift_mm": 0.0,
+      "max_tracking_error_mm": 1.8e-05,
+      "sole_clearance_mm": -0.02,
+      "knee_offset_mm": 56.0443,
+      "hock_offset_mm": -41.8142,
+      "skin_edge_ratio_p01_p99": [
+        0.9526,
+        1.1433
+      ]
+    },
+    {
+      "leg": "Back.L",
+      "forward_mm": -10.0,
+      "lift_mm": 14.0,
+      "angle_degrees": 8.0,
+      "max_bone_stretch_mm": 0.000156,
+      "max_support_pad_drift_mm": 0.0,
+      "max_tracking_error_mm": 5.9e-05,
+      "sole_clearance_mm": 12.1296,
+      "knee_offset_mm": 66.7742,
+      "hock_offset_mm": -40.7571,
+      "skin_edge_ratio_p01_p99": [
+        0.2853,
+        1.1046
+      ]
+    },
+    {
+      "leg": "Back.L",
+      "forward_mm": -10.0,
+      "lift_mm": 26.0,
+      "angle_degrees": 18.0,
+      "max_bone_stretch_mm": 0.000149,
+      "max_support_pad_drift_mm": 0.0,
+      "max_tracking_error_mm": 4.2e-05,
+      "sole_clearance_mm": 21.6062,
+      "knee_offset_mm": 73.7146,
+      "hock_offset_mm": -36.363,
+      "skin_edge_ratio_p01_p99": [
+        0.3253,
+        1.2172
+      ]
+    },
+    {
+      "leg": "Back.L",
+      "forward_mm": 15.0,
+      "lift_mm": 0.0,
+      "angle_degrees": 0.0,
+      "max_bone_stretch_mm": 0.000142,
+      "max_support_pad_drift_mm": 0.0,
+      "max_tracking_error_mm": 8e-06,
+      "sole_clearance_mm": -0.02,
+      "knee_offset_mm": 59.7338,
+      "hock_offset_mm": -38.4293,
+      "skin_edge_ratio_p01_p99": [
+        0.8419,
+        1.0683
+      ]
+    },
+    {
+      "leg": "Back.L",
+      "forward_mm": 15.0,
+      "lift_mm": 14.0,
+      "angle_degrees": 8.0,
+      "max_bone_stretch_mm": 0.000134,
+      "max_support_pad_drift_mm": 0.0,
+      "max_tracking_error_mm": 3.6e-05,
+      "sole_clearance_mm": 12.1296,
+      "knee_offset_mm": 68.9971,
+      "hock_offset_mm": -36.0889,
+      "skin_edge_ratio_p01_p99": [
+        0.2018,
+        1.1978
+      ]
+    },
+    {
+      "leg": "Back.L",
+      "forward_mm": 15.0,
+      "lift_mm": 26.0,
+      "angle_degrees": 18.0,
+      "max_bone_stretch_mm": 0.000171,
+      "max_support_pad_drift_mm": 0.0,
+      "max_tracking_error_mm": 5.6e-05,
+      "sole_clearance_mm": 21.6062,
+      "knee_offset_mm": 74.6859,
+      "hock_offset_mm": -29.901,
+      "skin_edge_ratio_p01_p99": [
+        0.3244,
+        1.3259
+      ]
+    },
+    {
+      "leg": "Back.L",
+      "forward_mm": 40.0,
+      "lift_mm": 0.0,
+      "angle_degrees": 0.0,
+      "max_bone_stretch_mm": 0.000134,
+      "max_support_pad_drift_mm": 0.0,
+      "max_tracking_error_mm": 1.7e-05,
+      "sole_clearance_mm": -0.02,
+      "knee_offset_mm": 60.7832,
+      "hock_offset_mm": -33.6147,
+      "skin_edge_ratio_p01_p99": [
+        0.7068,
+        1.1744
+      ]
+    },
+    {
+      "leg": "Back.L",
+      "forward_mm": 40.0,
+      "lift_mm": 14.0,
+      "angle_degrees": 8.0,
+      "max_bone_stretch_mm": 0.000149,
+      "max_support_pad_drift_mm": 0.0,
+      "max_tracking_error_mm": 3.7e-05,
+      "sole_clearance_mm": 12.1296,
+      "knee_offset_mm": 69.0484,
+      "hock_offset_mm": -29.9263,
+      "skin_edge_ratio_p01_p99": [
+        0.232,
+        1.3041
+      ]
+    },
+    {
+      "leg": "Back.L",
+      "forward_mm": 40.0,
+      "lift_mm": 26.0,
+      "angle_degrees": 18.0,
+      "max_bone_stretch_mm": 0.000142,
+      "max_support_pad_drift_mm": 0.0,
+      "max_tracking_error_mm": 3.3e-05,
+      "sole_clearance_mm": 21.6062,
+      "knee_offset_mm": 73.7473,
+      "hock_offset_mm": -22.0704,
+      "skin_edge_ratio_p01_p99": [
+        0.3135,
+        1.4443
+      ]
+    }
+  ]
+}
